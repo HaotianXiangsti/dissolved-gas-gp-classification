@@ -27,33 +27,47 @@ The scripts read the CV workbook with one sheet per electrode:
 
 **1. Blank subtraction.** Each curve is referenced to the mean of the three 0 ppm curves of the same electrode and gas:
 
-$$\Delta\mathbf{x} = \mathbf{x} - \bar{\mathbf{x}}_{0}, \qquad \bar{\mathbf{x}}_{0} = \frac{1}{3}\sum_{k=1}^{3} \mathbf{x}_{0,k}$$
+```math
+\Delta\mathbf{x} = \mathbf{x} - \bar{\mathbf{x}}_{0}, \qquad \bar{\mathbf{x}}_{0} = \frac{1}{3}\sum_{k=1}^{3} \mathbf{x}_{0,k}
+```
 
-where $\mathbf{x}$ is the current at the 200 potentials and $\mathbf{x}_{0,k}$ are the three 0 ppm curves.
+where $`\mathbf{x}`$ is the current at the 200 potentials and $`\mathbf{x}_{0,k}`$ are the three 0 ppm curves.
 
-**2. Several electrodes in the same water.** The blank-subtracted curves of the electrodes in $S = \{e_1, \dots, e_k\}$ are joined end to end; $k = 1$ is the single-electrode case:
+**2. Several electrodes in the same water.** The blank-subtracted curves of the electrodes in $`S = \{e_1, \dots, e_k\}`$ are joined end to end; $`k = 1`$ is the single-electrode case:
 
-$$\Delta\mathbf{x}_{S} = \big[\,\Delta\mathbf{x}_{e_1}^{\top},\ \Delta\mathbf{x}_{e_2}^{\top},\ \dots,\ \Delta\mathbf{x}_{e_k}^{\top}\,\big]^{\top}$$
+```math
+\Delta\mathbf{x}_{S} = \big[\,\Delta\mathbf{x}_{e_1}^{\top},\ \Delta\mathbf{x}_{e_2}^{\top},\ \dots,\ \Delta\mathbf{x}_{e_k}^{\top}\,\big]^{\top}
+```
 
-**3. Standardization and PCA.** Each entry is standardized with the training mean $m_j$ and standard deviation $s_j$, then projected onto the principal directions $\mathbf{W}$ that keep 99% of the training variance:
+**3. Standardization and PCA.** Each entry is standardized with the training mean $`m_j`$ and standard deviation $`s_j`$, then projected onto the principal directions $`\mathbf{W}`$ that keep 99% of the training variance:
 
-$$z_j = \frac{\Delta x_j - m_j}{s_j}, \qquad \mathbf{u} = \mathbf{W}^{\top}\mathbf{z}$$
+```math
+z_j = \frac{\Delta x_j - m_j}{s_j}, \qquad \mathbf{u} = \mathbf{W}^{\top}\mathbf{z}
+```
 
-**4. GP regression classifier.** For each gas $c$, a GP regression is fitted to the targets
+**4. GP regression classifier.** For each gas $`c`$, a GP regression is fitted to the targets
 
-$$y_i^{(c)} = \begin{cases} +1, & \text{sample } i \text{ is gas } c\\ -1, & \text{otherwise} \end{cases}$$
+```math
+y_i^{(c)} = \begin{cases} +1, & \text{sample } i \text{ is gas } c\\ -1, & \text{otherwise} \end{cases}
+```
 
-with a zero-mean prior $f_c \sim \mathcal{GP}(0, k)$ and an RBF kernel shared by the three gases,
+with a zero-mean prior $`f_c \sim \mathcal{GP}(0, k)`$ and an RBF kernel shared by the three gases,
 
-$$k(\mathbf{u},\mathbf{u}') = \sigma_f^{2}\exp\Big(-\frac{\lVert\mathbf{u}-\mathbf{u}'\rVert^{2}}{2\ell^{2}}\Big).$$
+```math
+k(\mathbf{u},\mathbf{u}') = \sigma_f^{2}\exp\Big(-\frac{\lVert\mathbf{u}-\mathbf{u}'\rVert^{2}}{2\ell^{2}}\Big).
+```
 
 The predicted gas has the largest posterior mean,
 
-$$\mu_c(\mathbf{u}_*) = \mathbf{k}_*^{\top}\big(\mathbf{K} + \sigma_n^{2}\mathbf{I}\big)^{-1}\mathbf{y}^{(c)}, \qquad \hat{c} = \arg\max_{c}\ \mu_c(\mathbf{u}_*),$$
+```math
+\mu_c(\mathbf{u}_*) = \mathbf{k}_*^{\top}\big(\mathbf{K} + \sigma_n^{2}\mathbf{I}\big)^{-1}\mathbf{y}^{(c)}, \qquad \hat{c} = \arg\max_{c}\ \mu_c(\mathbf{u}_*),
+```
 
-where $\mathbf{u}_*$ is the test sample, $K_{ij} = k(\mathbf{u}_i, \mathbf{u}_j)$ over the $n$ training samples, $[\mathbf{k}_*]_i = k(\mathbf{u}_*, \mathbf{u}_i)$ and $\sigma_n^2$ is the noise variance. The hyperparameters $\boldsymbol{\theta} = (\sigma_f, \ell, \sigma_n)$ maximize the marginal likelihood:
+where $`\mathbf{u}_*`$ is the test sample, $`K_{ij} = k(\mathbf{u}_i, \mathbf{u}_j)`$ over the $`n`$ training samples, $`[\mathbf{k}_*]_i = k(\mathbf{u}_*, \mathbf{u}_i)`$ and $`\sigma_n^2`$ is the noise variance. The hyperparameters $`\boldsymbol{\theta} = (\sigma_f, \ell, \sigma_n)`$ maximize the marginal likelihood:
 
-$$\boldsymbol{\theta}^{\star} = \arg\max_{\boldsymbol{\theta}} \sum_{c} \log \mathcal{N}\big(\mathbf{y}^{(c)};\, \mathbf{0},\, \mathbf{K}_{\boldsymbol{\theta}} + \sigma_n^{2}\mathbf{I}\big)$$
+```math
+\boldsymbol{\theta}^{\star} = \arg\max_{\boldsymbol{\theta}} \sum_{c} \log \mathcal{N}\big(\mathbf{y}^{(c)};\, \mathbf{0},\, \mathbf{K}_{\boldsymbol{\theta}} + \sigma_n^{2}\mathbf{I}\big)
+```
 
 **5. Evaluation.** Leave-one-out over the 45 samples of each electrode set (3 gases × 5 concentrations × 3 cycles): each sample is predicted by a model trained on the other 44. Standardization, PCA and the GP are fitted on the training samples only.
 
