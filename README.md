@@ -5,9 +5,43 @@ This repository identifies which gas (CH<sub>4</sub>, CO<sub>2</sub> or N<sub>2<
 - **One electrode in the water**: a single electrode identifies the gas.
 - **Several electrodes in the same water**: the curves of several electrodes are combined.
 
+## Getting started
+
+**1. Get the code.** Clone the repository, or click **Code → Download ZIP** on this page and unzip it:
+
+```bash
+git clone https://github.com/HaotianXiangsti/dissolved-gas-gp-classification.git
+cd dissolved-gas-gp-classification
+```
+
+**2. Put the data workbook in the repository folder.** Copy `CV_Data_Different_Catalyst_Dissolved_Gas_.xlsx` into the top-level folder, at the same level as the `.py` scripts (not inside `results/`):
+
+```
+dissolved-gas-gp-classification/
+├── CV_Data_Different_Catalyst_Dissolved_Gas_.xlsx   <- put the workbook here
+├── prepare_data.py
+├── gp_gas_classification.py
+├── compare_classifiers.py
+├── requirements.txt
+├── README.md
+└── results/
+```
+
+`prepare_data.py` reads the `.xlsx` file it finds in this folder, so the file name does not need to match exactly; keep only one `.xlsx` file there. A workbook stored elsewhere can be given by its path instead: `python prepare_data.py /path/to/workbook.xlsx`.
+
+**3. Install the packages and run.**
+
+```bash
+pip install -r requirements.txt
+python prepare_data.py                               # reads the .xlsx in this folder, writes data/*.csv
+python gp_gas_classification.py                      # each electrode alone, and all 9 together
+```
+
+More options are listed under [Usage](#usage).
+
 ## Data
 
-Place `CV_Data_Different_Catalyst_Dissolved_Gas_.xlsx` in the repository folder, next to the scripts. The workbook has one sheet per electrode:
+The workbook has one sheet per electrode:
 
 - **Electrodes (9):** Ni, Zn, Co, Pt, Pd, Ag, Au, Cu on zeolite/CNT/Au SPE, and zeolite only.
 - **Gases and concentrations (ppm):**
