@@ -1,0 +1,14 @@
+Leave-one-out accuracy (45 samples per electrode set)
+
+                           GP regression  LDA (shrinkage)  Logistic regression  kNN (3 neighbors)  MLP (32 hidden units)  GP classifier (Laplace)  SVM (RBF kernel)
+Ni                                 100.0            100.0                 97.8              100.0                  100.0                     97.8              97.8
+Zn                                 100.0            100.0                 97.8              100.0                  100.0                     97.8              97.8
+Co                                 100.0            100.0                 97.8               97.8                   97.8                     97.8              97.8
+Pt                                 100.0            100.0                100.0               97.8                  100.0                    100.0              95.6
+Pd                                  97.8            100.0                100.0               97.8                   97.8                     97.8              95.6
+Ag                                 100.0            100.0                100.0              100.0                   97.8                    100.0             100.0
+Au                                 100.0             97.8                100.0              100.0                  100.0                    100.0             100.0
+Cu                                  97.8             97.8                 97.8               97.8                   97.8                     97.8              97.8
+Zeolite_only                       100.0            100.0                100.0              100.0                  100.0                    100.0             100.0
+Mean of single electrodes           99.5             99.5                 99.0               99.0                   99.0                     98.8              98.0
+All 9 electrodes                   100.0            100.0                100.0              100.0                  100.0                    100.0             100.0

@@ -1,0 +1,451 @@
+electrodes,gas,concentration_ppm,cycle,predicted,correct,P(CH4),P(CO2),P(N2O)
+Ni,CH4,1.1,1,CH4,True,1.0,0.0,0.0
+Ni,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Ni,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Ni,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Ni,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Ni,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Ni,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Ni,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Ni,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Ni,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Ni,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Ni,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Ni,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Ni,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Ni,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Ni,CO2,0.5,1,CO2,True,0.0,0.9992,0.0008
+Ni,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Ni,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Ni,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Ni,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Ni,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Ni,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Ni,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Ni,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Ni,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Ni,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Ni,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Ni,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Ni,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Ni,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Ni,N2O,1.2,1,N2O,True,0.0,0.0,1.0
+Ni,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Ni,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Ni,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Ni,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Ni,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Ni,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Ni,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Ni,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Ni,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Ni,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Ni,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Ni,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Ni,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Ni,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Zn,CH4,1.1,1,CH4,True,0.4212,0.281,0.2978
+Zn,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Zn,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Zn,CH4,2.2,1,CH4,True,0.8845,0.0522,0.0632
+Zn,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Zn,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Zn,CH4,6.8,1,CH4,True,0.8888,0.0912,0.02
+Zn,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Zn,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Zn,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Zn,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Zn,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Zn,CH4,15.98,1,CH4,True,0.9995,0.0002,0.0002
+Zn,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Zn,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Zn,CO2,0.5,1,CO2,True,0.2198,0.5498,0.2305
+Zn,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Zn,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Zn,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Zn,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Zn,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Zn,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Zn,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Zn,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Zn,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Zn,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Zn,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Zn,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Zn,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Zn,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Zn,N2O,1.2,1,N2O,True,0.0,0.0275,0.9725
+Zn,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Zn,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Zn,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Zn,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Zn,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Zn,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Zn,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Zn,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Zn,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Zn,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Zn,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Zn,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Zn,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Zn,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Co,CH4,1.1,1,CH4,True,1.0,0.0,0.0
+Co,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Co,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Co,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Co,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Co,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Co,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Co,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Co,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Co,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Co,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Co,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Co,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Co,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Co,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Co,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+Co,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Co,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Co,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Co,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Co,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Co,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Co,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Co,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Co,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Co,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Co,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Co,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Co,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Co,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Co,N2O,1.2,1,N2O,True,0.0,0.0,1.0
+Co,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Co,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Co,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Co,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Co,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Co,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Co,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Co,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Co,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Co,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Co,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Co,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Co,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Co,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Pt,CH4,1.1,1,CH4,True,1.0,0.0,0.0
+Pt,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Pt,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Pt,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Pt,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Pt,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Pt,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Pt,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Pt,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Pt,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Pt,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Pt,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Pt,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Pt,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Pt,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Pt,CO2,0.5,1,CO2,True,0.0005,0.9912,0.0082
+Pt,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Pt,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Pt,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Pt,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Pt,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Pt,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Pt,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Pt,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Pt,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Pt,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Pt,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Pt,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Pt,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Pt,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Pt,N2O,1.2,1,N2O,True,0.0222,0.3498,0.628
+Pt,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Pt,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Pt,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Pt,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Pt,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Pt,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Pt,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Pt,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Pt,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Pt,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Pt,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Pt,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Pt,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Pt,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Pd,CH4,1.1,1,CH4,True,0.8462,0.043,0.1108
+Pd,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Pd,CH4,1.1,3,CH4,True,0.9998,0.0002,0.0
+Pd,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Pd,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Pd,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Pd,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Pd,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Pd,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Pd,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Pd,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Pd,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Pd,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Pd,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Pd,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Pd,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+Pd,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Pd,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Pd,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Pd,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Pd,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Pd,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Pd,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Pd,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Pd,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Pd,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Pd,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Pd,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Pd,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Pd,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Pd,N2O,1.2,1,CO2,False,0.0,0.838,0.162
+Pd,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Pd,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Pd,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Pd,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Pd,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Pd,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Pd,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Pd,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Pd,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Pd,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Pd,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Pd,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Pd,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Pd,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Ag,CH4,1.1,1,CH4,True,1.0,0.0,0.0
+Ag,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Ag,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Ag,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Ag,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Ag,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Ag,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Ag,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Ag,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Ag,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Ag,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Ag,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Ag,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Ag,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Ag,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Ag,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+Ag,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Ag,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Ag,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Ag,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Ag,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Ag,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Ag,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Ag,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Ag,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Ag,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Ag,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Ag,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Ag,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Ag,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Ag,N2O,1.2,1,N2O,True,0.0,0.0,1.0
+Ag,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Ag,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Ag,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Ag,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Ag,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Ag,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Ag,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Ag,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Ag,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Ag,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Ag,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Ag,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Ag,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Ag,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Au,CH4,1.1,1,CH4,True,0.8192,0.0865,0.0942
+Au,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Au,CH4,1.1,3,CH4,True,0.9998,0.0002,0.0
+Au,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Au,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Au,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Au,CH4,6.8,1,CH4,True,0.4698,0.2658,0.2645
+Au,CH4,6.8,2,CH4,True,0.9998,0.0002,0.0
+Au,CH4,6.8,3,CH4,True,0.9998,0.0002,0.0
+Au,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Au,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Au,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Au,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Au,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Au,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Au,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+Au,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Au,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Au,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Au,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Au,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Au,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Au,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Au,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Au,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Au,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Au,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Au,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Au,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Au,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Au,N2O,1.2,1,N2O,True,0.0,0.0,1.0
+Au,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Au,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Au,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Au,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Au,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Au,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Au,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Au,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Au,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Au,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Au,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Au,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Au,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Au,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Cu,CH4,1.1,1,CH4,True,0.9995,0.0002,0.0002
+Cu,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Cu,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Cu,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Cu,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Cu,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Cu,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Cu,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Cu,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+Cu,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Cu,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Cu,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Cu,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Cu,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Cu,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Cu,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+Cu,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Cu,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Cu,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Cu,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Cu,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Cu,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Cu,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Cu,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Cu,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Cu,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Cu,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Cu,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Cu,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Cu,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Cu,N2O,1.2,1,CO2,False,0.0,1.0,0.0
+Cu,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Cu,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Cu,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Cu,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Cu,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Cu,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Cu,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Cu,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Cu,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Cu,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Cu,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Cu,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Cu,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Cu,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+Zeolite_only,CH4,1.1,1,CH4,True,0.9742,0.015,0.0107
+Zeolite_only,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,6.8,3,CH4,True,0.661,0.1705,0.1685
+Zeolite_only,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+Zeolite_only,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+Zeolite_only,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+Zeolite_only,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+Zeolite_only,N2O,1.2,1,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+Zeolite_only,N2O,12.0,3,N2O,True,0.0,0.0,1.0
+All 9 electrodes,CH4,1.1,1,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,1.1,2,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,1.1,3,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,2.2,1,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,2.2,2,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,2.2,3,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,6.8,1,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,6.8,2,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,6.8,3,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,11.35,1,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,11.35,2,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,11.35,3,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,15.98,1,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,15.98,2,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CH4,15.98,3,CH4,True,1.0,0.0,0.0
+All 9 electrodes,CO2,0.5,1,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,0.5,2,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,0.5,3,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,1.0,1,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,1.0,2,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,1.0,3,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,2.0,1,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,2.0,2,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,2.0,3,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,4.0,1,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,4.0,2,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,4.0,3,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,8.0,1,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,8.0,2,CO2,True,0.0,1.0,0.0
+All 9 electrodes,CO2,8.0,3,CO2,True,0.0,1.0,0.0
+All 9 electrodes,N2O,1.2,1,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,1.2,2,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,1.2,3,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,3.6,1,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,3.6,2,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,3.6,3,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,6.0,1,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,6.0,2,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,6.0,3,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,8.4,1,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,8.4,2,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,8.4,3,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,12.0,1,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,12.0,2,N2O,True,0.0,0.0,1.0
+All 9 electrodes,N2O,12.0,3,N2O,True,0.0,0.0,1.0

@@ -1,0 +1,77 @@
+Leave-one-out accuracy (45 samples each)
+electrodes                     correct  accuracy
+Ni                              45/45   100.0%
+Zn                              45/45   100.0%
+Co                              45/45   100.0%
+Pt                              45/45   100.0%
+Pd                              44/45    97.8%
+Ag                              45/45   100.0%
+Au                              45/45   100.0%
+Cu                              44/45    97.8%
+Zeolite_only                    45/45   100.0%
+All 9 electrodes                45/45   100.0%
+mean over single electrodes              99.5%
+
+Misclassified samples (2):
+  Pd                           N2O 1.2 ppm cycle 1 -> CO2
+  Cu                           N2O 1.2 ppm cycle 1 -> CO2
+
+Confusion matrix: Ni
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: Zn
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: Co
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: Pt
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: Pd
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         1        14
+
+Confusion matrix: Ag
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: Au
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: Cu
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         1        14
+
+Confusion matrix: Zeolite_only
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
+
+Confusion matrix: All 9 electrodes
+          pred CH4  pred CO2  pred N2O
+true CH4        15         0         0
+true CO2         0        15         0
+true N2O         0         0        15
