@@ -7,7 +7,7 @@ This repository identifies which gas (CH<sub>4</sub>, CO<sub>2</sub> or N<sub>2<
 
 ## Data
 
-The scripts read the CV workbook with one sheet per electrode:
+Place `CV_Data_Different_Catalyst_Dissolved_Gas_.xlsx` in the repository folder, next to the scripts. The workbook has one sheet per electrode:
 
 - **Electrodes (9):** Ni, Zn, Co, Pt, Pd, Ag, Au, Cu on zeolite/CNT/Au SPE, and zeolite only.
 - **Gases and concentrations (ppm):**
@@ -75,7 +75,7 @@ where $`\mathbf{u}_*`$ is the test sample, $`K_{ij} = k(\mathbf{u}_i, \mathbf{u}
 
 ```bash
 pip install -r requirements.txt
-python prepare_data.py path/to/CV_workbook.xlsx       # writes data/*.csv
+python prepare_data.py                               # reads the .xlsx in this folder, writes data/*.csv
 python gp_gas_classification.py                      # each electrode alone, and all 9 together
 python gp_gas_classification.py --electrodes Ni,Zn   # any chosen set of electrodes in the same water
 python gp_gas_classification.py --subsets            # all 511 electrode sets (a few minutes)

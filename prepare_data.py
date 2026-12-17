@@ -3,10 +3,13 @@
 The workbook has one sheet per electrode. Each sheet holds three gas blocks (CH4, CO2, N2O); each block
 has a potential column followed by 18 current columns: 0 ppm and five concentrations, three cycles each.
 
-Usage: python prepare_data.py path/to/CV_workbook.xlsx [--out-dir data]
+Usage: python prepare_data.py [workbook.xlsx] [--out-dir data]
+With no workbook given, the .xlsx file placed in this folder is used.
 """
 import argparse
+import glob
 import os
+import sys
 
 import numpy as np
 import openpyxl
@@ -42,8 +45,16 @@ def main(xlsx, out_dir):
 
 
 if __name__ == "__main__":
+    here = os.path.dirname(os.path.abspath(__file__))
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("xlsx")
-    ap.add_argument("--out-dir", default="data")
+    ap.add_argument("xlsx", nargs="?")
+    ap.add_argument("--out-dir", default=os.path.join(here, "data"))
     a = ap.parse_args()
-    main(a.xlsx, a.out_dir)
+    xlsx = a.xlsx
+    if xlsx is None:
+        found = sorted(f for f in glob.glob(os.path.join(here, "*.xlsx")) if not os.path.basename(f).startswith("~$"))
+        if len(found) != 1:
+            sys.exit("Place the CV workbook (.xlsx) in this folder, or give its path: python prepare_data.py <workbook>.xlsx")
+        xlsx = found[0]
+    print(f"reading {os.path.basename(xlsx)}")
+    main(xlsx, a.out_dir)
